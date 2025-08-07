@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "apis1": {
+      "type": "apis"
+    },
+    "storage1": {
+      "type": "storage",
+      "connectionId": "DocumentServiceSettings:ConnectionString",
+      "dynamicId": null
+    },
+    "mssql1": {
+      "type": "mssql",
+      "connectionId": "ConnectionStrings:ReconciliationConnection",
+      "dynamicId": null
+    }
+  }
+}
